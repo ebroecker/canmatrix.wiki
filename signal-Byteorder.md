@@ -1,0 +1,60 @@
+###First Example:
+
+Frame with two 32-bit signals in motorola one can-frame 
+
+```
+ 7 6 5 4 3 2 1 0 
+0msb----->
+1  signal1
+2
+3       ---->lsb
+4msb----->
+5  signal2
+6
+7       ---->lsb
+```
+
+DBC:
+```
+BO_ 291 newFrameMotorola: 8 Vector__XXX
+ SG_ signal1 : 7|32@0- (1,0) [0|0] "" Vector__XXX  (start of most significant bit)
+ SG_ signal2 : 39|32@0- (1,0) [0|0] "" Vector__XXX (start of most significant bit)
+```
+
+candb++ views: 
+```
+signal1: 24 (start of least significant bit?)
+signal2: 56 (start of least significant bit?)
+```
+###Second Example:
+```
+ 7 6 5 4 3 2 1 0 
+0        msb--->
+1------------>lsb
+2
+3       
+4
+5
+6
+7
+```
+
+DBC:
+```
+startbit 3
+length 11
+```
+
+dbf:
+```
+length 11
+byte 2 (counting starts with byte 1)
+bit 1
+```
+
+##found docs about kcd
+"Least significant bit offset of the signal relative to the least significant bit of the messages data payload."
+least significant bit?
+
+## estimation about dbf
+least significant bit?
