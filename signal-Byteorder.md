@@ -26,6 +26,11 @@ candb++ views:
 signal1: 24 (start of least significant bit?)
 signal2: 56 (start of least significant bit?)
 ```
+
+Dbf:
+byte 4 bit 0
+byte 8 bit 0
+
 ###Second Example:
 ```
  7 6 5 4 3 2 1 0 
