@@ -17,19 +17,21 @@ Frame with two 32-bit signals in motorola one can-frame
 DBC:
 ```
 BO_ 291 newFrameMotorola: 8 Vector__XXX
- SG_ signal1 : 7|32@0- (1,0) [0|0] "" Vector__XXX  (start of most significant bit)
- SG_ signal2 : 39|32@0- (1,0) [0|0] "" Vector__XXX (start of most significant bit)
+ SG_ signal1 : 7|32@0- (1,0) [0|0] "" Vector__XXX  (most significant bit)
+ SG_ signal2 : 39|32@0- (1,0) [0|0] "" Vector__XXX (most significant bit)
 ```
 
 candb++ views: 
 ```
-signal1: 24 (start of least significant bit?)
-signal2: 56 (start of least significant bit?)
+signal1: 24 (least significant bit?)
+signal2: 56 (least significant bit?)
 ```
 
 Dbf:
+```
 byte 4 bit 0
 byte 8 bit 0
+```
 
 ###Second Example:
 ```
