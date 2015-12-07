@@ -52,6 +52,11 @@ startbit 3
 length 11
 ```
 
+candb++ views: 
+```
+Startbit 9 (least significant bit?)
+```
+
 dbf:
 ```
 length 11
