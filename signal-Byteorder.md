@@ -4,14 +4,14 @@ Frame with two 32-bit signals in motorola one can-frame
 
 ```
  7 6 5 4 3 2 1 0 
-0msb----->
+0>msb-----
 1  signal1
 2
-3       ---->lsb
-4msb----->
+3       ----lsb>
+4>msb-----
 5  signal2
 6
-7       ---->lsb
+7       ----lsb>
 ```
 
 DBC:
@@ -36,8 +36,8 @@ byte 8 bit 0
 ###Second Example:
 ```
  7 6 5 4 3 2 1 0 
-0        msb--->
-1------------>lsb
+0        >msb---
+1---------lsb>
 2
 3       
 4
