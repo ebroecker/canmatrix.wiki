@@ -75,3 +75,27 @@ least significant bit?
 
 ## estimation about dbf
 least significant bit?
+
+## new formulars from dmahurin
+
+Note the basic operations used.
+
+1. convert from lsb0 bit numbering to msb0 bit numbering (or msb0 to lsb0)
+
+b = b - (b % 8) + 7 - (b % 8)
+
+2. convert from lsbit of signal data to msbit of signal data, when bit numbering  is msb0
+
+b = b + 1 - length
+
+3. convert from msbit of signal data to lsbit of signal data, when bit numbering is msb0
+
+b = b + length - 1
+
+So conversion from msbit in lsb0 bit numbering to msbit in lsb0 bit numbering is:
+
+b = b - (b % 8) + 7 - (b % 8)
+
+b = b + length - 1
+
+b = b - (b % 8) + 7 - (b % 8)
