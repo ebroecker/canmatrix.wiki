@@ -1,7 +1,38 @@
 ### Overview Motorola vs. Intel-Format in Can-Frame
 
-till I write down the info here please refer to [Mathworks-Side](http://de.mathworks.com/help/vnt/ug/canpack.html?requestedDomain=www.mathworks.com)
+Some explanations of CAN byte order and bit numbering:
 
+[openxcplatform-bitnumbering](http://vi-firmware.openxcplatform.com/en/master/config/bit-numbering.html)
+
+[Mathworks-Side](http://de.mathworks.com/help/vnt/ug/canpack.html?requestedDomain=www.mathworks.com)
+
+CAN frame data is either in big endian or little endian byte format.
+
+The bits are numbered by the file format either using MSB first (MSB0) or LSB first (LSB0).
+
+With "consistent" format/numbering, bit numbering follows the byte format. MSB0 for big endian, LSB0 for little endian.
+
+[ietf-endianess](http://www.ietf.org/rfc/ien/ien137.txt)
+
+Usually the start bit referenced by the file formats reference the start of the signal data within the message independent of the endianess of the signal. With some formats (DBF), the startbit may always reference the LSB of the signal data.
+
+Common formats:
+
+KCD, SYM (consistent bit numbering)
+- little,LSB0
+- big,MSB0
+
+DBC, ARXML (OSEK bit numbering)
+- little,LSB0
+- big,LSB0 (inconsistent)
+
+DBF (startBit=LSB, startByte and startBit specified separately)
+- little,LSB0
+- big,LSB0,startBit=LSB (inconsistent)
+
+Legacy canmatrix (yaml, json) (Note: internally canmatrix now uses consistent bit numbering)
+- little,LSB0
+- big,LSB0,startBit=LSB (inconsistent)
 
 ###First Example:
 
