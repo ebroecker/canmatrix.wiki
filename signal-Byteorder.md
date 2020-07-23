@@ -130,3 +130,7 @@ b = b - (b % 8) + 7 - (b % 8)
 b = b + length - 1
 
 b = b - (b % 8) + 7 - (b % 8)
+
+#byte order names
+little_endian == Intel == MOST-SIGNIFICANT-BYTE-LAST
+big_endian == Motorols == MOST-SIGNIFICANT-BYTE-FIRST
